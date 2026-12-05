@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "skipLibCheck": true,
+    "noUncheckedIndexedAccess": true,
+    "types": ["node"],
+    "rootDir": "src",
+    "rewriteRelativeImportExtensions": true,
+    "outDir": ".test/unit"
+  },
+  "include": ["src/client/lib/maze.ts", "src/client/lib/maze.test.ts"]
+}

@@ -27,7 +27,8 @@ body {
 .board {
   display: grid;
   aspect-ratio: 1 / 1;
-  width: 100%;
+  width: min(100%, 100cqh);
+  max-height: 100%;
   overflow: hidden;
   border: 3px solid var(--ink);
   border-radius: 14px;
@@ -37,6 +38,52 @@ body {
   touch-action: none;
   user-select: none;
 }
+
+/* The expanded view is a fixed-height iframe: the board has to shrink to fit
+   whatever is left after the header, stats and d-pad. */
+.game-shell {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0.7rem 0.75rem;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--paper);
+}
+
+.game-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  width: 100%;
+  max-width: 430px;
+  height: 100%;
+  min-height: 0;
+}
+
+.board-slot {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  container-type: size;
+}
+
+@supports not (width: 1cqh) {
+  .board { width: min(100%, 58vh); }
+}
+
+@media (max-height: 660px) {
+  .game-meta { display: none; }
+  .game-footer { display: none; }
+}
+
+@media (max-height: 580px) {
+  .game-shell { padding: 0.5rem; }
+  .game-col { gap: 0.4rem; }
+}
+
 
 .cell {
   position: relative;
@@ -129,9 +176,9 @@ body {
 
 .preview {
   display: grid;
-  width: 150px;
+  width: 118px;
   aspect-ratio: 1 / 1;
-  margin: 1rem auto 0.65rem;
+  margin: 0.7rem auto 0.45rem;
   border-radius: 12px;
   overflow: hidden;
   background:
@@ -217,4 +264,11 @@ body {
   .won > div {
     animation: none;
   }
+}
+
+/* Inline cards on desktop are ~732px wide; give the cover art a little more room. */
+@media (min-width: 560px) {
+  .splash-card { max-width: 520px; }
+  .splash-title { font-size: 1.7rem; }
+  .splash-preview { width: 148px; }
 }

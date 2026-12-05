@@ -48,7 +48,7 @@ function Preview({ seed }: { seed: number }) {
 
   return (
     <div
-      className="preview"
+      className="preview splash-preview"
       style={{ gridTemplateColumns: `repeat(${size}, minmax(0, 1fr))` }}
       aria-hidden="true"
     >
@@ -63,7 +63,6 @@ const Splash = () => {
   const [streak] = useState<Streak | null>(() => readStreak(day));
   const [stats, setStats] = useState<Stats | null>(null);
   // `context` is undefined when the page is opened outside Reddit (local dev).
-  const username = context?.username;
   const embedded = Boolean(context);
 
   useEffect(() => {
@@ -82,24 +81,32 @@ const Splash = () => {
     };
   }, [day]);
 
+  const statsLine =
+    stats && stats.solvers > 0
+      ? `${stats.solvers} ${stats.solvers === 1 ? 'player has' : 'players have'} solved today${
+          stats.bestSteps !== null ? ` · best ${stats.bestSteps} steps` : ''
+        }`
+      : 'Be the first to light all three lanterns today.';
+
   return (
-    <div className="relative flex min-h-full w-full justify-center bg-[var(--bg)] px-4 py-5 text-[var(--paper)]">
-      <div className="flex w-full max-w-[420px] flex-col items-center text-center">
-        <p className="text-[0.68rem] font-semibold uppercase tracking-[0.42em] text-[var(--amber)]">
+    <div className="flex min-h-full w-full justify-center bg-[var(--bg)] px-4 py-4 text-[var(--paper)]">
+      <div className="splash-card flex w-full max-w-[430px] flex-col items-center justify-center text-center">
+        <p className="text-[0.66rem] font-semibold uppercase tracking-[0.42em] text-[var(--amber)]">
           Wander
         </p>
 
-        <h1 className="mt-2 text-[1.55rem] font-semibold leading-snug">
+        <h1 className="splash-title mt-2 text-[1.35rem] font-semibold leading-tight">
           Three lanterns.
           <br />
           One gate.
-          <br />
-          <span className="text-[var(--amber)]">A new maze every day.</span>
         </h1>
+        <p className="mt-1 text-[1.05rem] font-semibold leading-tight text-[var(--amber)]">
+          A new maze every day.
+        </p>
 
         <Preview seed={daySeed(day)} />
 
-        <p className="mt-1 text-[0.8rem] text-[var(--muted)]">
+        <p className="text-[0.78rem] text-[var(--muted)]">
           Maze #{number} · {formatDay(day)}
         </p>
 
@@ -112,42 +119,23 @@ const Splash = () => {
             }
             requestExpandedMode(event.nativeEvent, 'game');
           }}
-          className="mt-4 w-full rounded-2xl bg-[var(--amber)] px-6 py-3 text-base font-semibold text-[#20160c] shadow-[0_10px_30px_rgba(240,166,60,0.28)] transition-transform hover:-translate-y-0.5 active:translate-y-0"
+          className="mt-3 w-full rounded-2xl bg-[var(--amber)] px-6 py-2.5 text-[0.98rem] font-semibold text-[#20160c] shadow-[0_10px_30px_rgba(240,166,60,0.28)] transition-transform hover:-translate-y-0.5 active:translate-y-0"
         >
           Play today&apos;s maze
         </button>
 
-        <div className="mt-3 flex w-full flex-wrap items-center justify-center gap-2 text-[0.72rem] text-[var(--muted)]">
+        <div className="mt-2.5 flex w-full flex-wrap items-center justify-center gap-2 text-[0.68rem] text-[var(--muted)]">
           <span className="chip">Arrows · swipe · tap</span>
           <span className="chip">Par-based score</span>
           {streak && <span className="chip chip--hot">🔥 {streak.count}-day streak</span>}
         </div>
 
-        <p className="mt-4 text-[0.78rem] leading-relaxed text-[var(--muted)]">
-          {stats && stats.solvers > 0 ? (
-            <>
-              <span className="text-[var(--paper)]">{stats.solvers}</span>{' '}
-              {stats.solvers === 1 ? 'player has' : 'players have'} solved today
-              {stats.bestSteps !== null && (
-                <>
-                  {' '}
-                  · best <span className="text-[var(--paper)]">{stats.bestSteps}</span> steps
-                </>
-              )}
-            </>
-          ) : (
-            <>Be the first to light all three lanterns today.</>
-          )}
+        <p className="mt-2.5 text-[0.76rem] leading-snug text-[var(--muted)]">
+          {statsLine}
         </p>
 
-        {username && (
-          <p className="mt-2 text-[0.72rem] text-[var(--muted)]">
-            Playing as u/{username}
-          </p>
-        )}
-
-        <p className="mt-5 pt-2 text-[0.62rem] uppercase tracking-[0.22em] text-[var(--muted)]">
-          Resets at midnight UTC
+        <p className="mt-2 text-[0.6rem] uppercase tracking-[0.22em] text-[var(--muted)]">
+          New maze at midnight UTC
         </p>
       </div>
     </div>

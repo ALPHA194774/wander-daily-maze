@@ -49,5 +49,8 @@
   },
   "marketingAssets": {
     "icon": "assets/icon.png"
+  },
+  "dev": {
+    "subreddit": "wander_daily_maze_dev"
   }
 }

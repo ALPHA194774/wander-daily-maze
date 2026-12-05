@@ -53,6 +53,7 @@ Finishing also updates your **daily streak** (stored locally, so it survives bet
 ```
 devvit.json                 app config: entrypoints, permissions, menu, triggers
 assets/icon.png             app icon
+tsconfig.test.json          emit config for the unit-test run
 src/client/
   splash.html               inline post entrypoint
   splash.tsx                cover art, daily stats, play button
@@ -85,7 +86,7 @@ npm run deploy       # typecheck + lint + devvit upload
 npm run launch       # deploy + devvit publish
 ```
 
-> `npm run test:unit` bundles the test with esbuild and runs it with `node --test`, because some Node distributions ship without TypeScript stripping. It checks determinism, full reachability, lantern placement, and that par is sane across 50 seeds.
+> `npm run test:unit` compiles the generator and its tests with `tsc -p tsconfig.test.json` and runs them through `node --test`. Besides determinism, reachability and lantern placement, one test solves the puzzle independently: a BFS over `(cell, lanterns collected)` states asserts that the advertised par is exactly the shortest possible route.
 
 ## Fairness and data
 

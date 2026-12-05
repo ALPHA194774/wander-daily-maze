@@ -267,8 +267,8 @@ export const App = () => {
   }
 
   return (
-    <div className="relative flex min-h-full w-full justify-center bg-[var(--bg)] px-3 py-4 text-[var(--paper)]">
-      <div className="w-full max-w-[430px]">
+    <div className="game-shell">
+      <div className="game-col">
         <header className="flex items-end justify-between">
           <div>
             <h1 className="text-[0.72rem] font-semibold uppercase tracking-[0.42em] text-[var(--amber)]">
@@ -295,39 +295,45 @@ export const App = () => {
           </div>
         </header>
 
-        <div className="mt-4 grid grid-cols-3 gap-2 text-center">
+        <div className="mt-3 grid grid-cols-3 gap-2 text-center">
           <Stat label="Steps" value={game.steps} />
           <Stat label="Par" value={maze.par} />
           <Stat label="Lanterns" value={`${lanternsFound}/3`} />
         </div>
 
         {help && (
-          <div className="mt-3 rounded-xl border border-[var(--line)] bg-[var(--panel)] p-3 text-[0.82rem] leading-relaxed text-[var(--muted)]">
+          <div className="mt-2 rounded-xl border border-[var(--line)] bg-[var(--panel)] p-3 text-[0.78rem] leading-relaxed text-[var(--muted)]">
             Collect the <span className="text-[var(--amber)]">three lanterns</span>, then reach the{' '}
             <span className="text-[var(--paper)]">gate</span>. Every step counts — can you match par?
             Move with the arrows, swipe, or tap a neighbouring tile.
           </div>
         )}
 
-        <div
-          className="board mt-4"
-          style={{ gridTemplateColumns: `repeat(${size}, minmax(0, 1fr))` }}
-          onTouchStart={onTouchStart}
-          onTouchEnd={onTouchEnd}
-        >
-          {cells}
+        <div className="board-slot">
+          <div
+            className="board"
+            style={{ gridTemplateColumns: `repeat(${size}, minmax(0, 1fr))` }}
+            onTouchStart={onTouchStart}
+            onTouchEnd={onTouchEnd}
+          >
+            {cells}
+          </div>
         </div>
 
-        <p className="mt-2 text-center text-[0.75rem] text-[var(--muted)]">
-          {bestToday !== null && !game.done ? `Your best today: ${bestToday} steps` : '\u00a0'}
-        </p>
-        <p className="text-center text-[0.72rem] text-[var(--muted)]">
-          {stats && stats.solvers > 0
-            ? `${stats.solvers} solved today${stats.bestSteps !== null ? ` · best ${stats.bestSteps} steps` : ''}`
-            : 'No one has solved today yet. Set the pace.'}
-        </p>
+        <div className="game-meta">
+          <p className="text-center text-[0.72rem] text-[var(--muted)]">
+            {bestToday !== null && !game.done
+              ? `Your best today: ${bestToday} steps`
+              : '\u00a0'}
+          </p>
+          <p className="text-center text-[0.7rem] text-[var(--muted)]">
+            {stats && stats.solvers > 0
+              ? `${stats.solvers} solved today${stats.bestSteps !== null ? ` · best ${stats.bestSteps} steps` : ''}`
+              : 'No one has solved today yet. Set the pace.'}
+          </p>
+        </div>
 
-        <div className="mt-4 flex items-center justify-center gap-4">
+        <div className="flex items-center justify-center gap-4">
           <div className="grid grid-cols-3 gap-1.5">
             <span />
             <Pad direction={NORTH} label="Up" onMove={move} />
@@ -336,7 +342,7 @@ export const App = () => {
             <button
               type="button"
               onClick={reset}
-              className="h-12 w-12 rounded-xl border border-[var(--line)] text-[0.7rem] uppercase tracking-wider text-[var(--muted)] transition-colors hover:text-[var(--paper)]"
+              className="pad h-11 w-11 rounded-xl border border-[var(--line)] text-[0.65rem] uppercase tracking-wider text-[var(--muted)] transition-colors hover:text-[var(--paper)]"
             >
               Reset
             </button>
@@ -347,7 +353,7 @@ export const App = () => {
           </div>
         </div>
 
-        <p className="mt-3 text-center text-[0.7rem] text-[var(--muted)]">
+        <p className="game-footer text-center text-[0.66rem] text-[var(--muted)]">
           A new maze at midnight UTC · arrows, swipe, or tap
         </p>
 
@@ -426,7 +432,7 @@ function Pad({
       type="button"
       onClick={() => onMove(direction)}
       aria-label={label}
-      className="pad h-12 w-12 rounded-xl border border-[var(--line)] text-sm text-[var(--paper)] transition-colors hover:border-[var(--amber)]"
+      className="pad h-11 w-11 rounded-xl border border-[var(--line)] text-sm text-[var(--paper)] transition-colors hover:border-[var(--amber)]"
     >
       {glyph}
     </button>

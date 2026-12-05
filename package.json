@@ -1,7 +1,7 @@
 {
   "private": true,
   "name": "wander-daily-maze",
-  "version": "1.0.0",
+  "version": "0.0.0",
   "license": "BSD-3-Clause",
   "type": "module",
   "scripts": {
@@ -13,7 +13,7 @@
     "login": "devvit login",
     "prettier": "prettier --write .",
     "test:types": "tsc --build",
-    "test:unit": "esbuild src/client/lib/maze.test.ts --bundle --platform=node --format=esm --external:node:* --outfile=.test/maze.test.mjs && node --test .test/maze.test.mjs"
+    "test:unit": "tsc -p tsconfig.test.json && node --test .test/unit/client/lib/maze.test.js"
   },
   "engines": {
     "node": ">=24.0.0"
