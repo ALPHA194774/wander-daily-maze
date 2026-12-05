@@ -47,9 +47,9 @@ export const api = new Hono();
 
 api.get('/stats', async (c) => {
   const day = today();
-  const username = await reddit.getCurrentUsername();
 
   try {
+    const username = await reddit.getCurrentUsername();
     return c.json<DailyStats>(await readStats(day, username));
   } catch (error) {
     console.error(`Stats error for day ${day}:`, error);
