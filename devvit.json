@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "wander-daily-maze",
+  "permissions": {
+    "redis": true
+  },
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "entry": "splash.html",
+        "styles": {
+          "height": "tall",
+          "backgroundColor": "#120F0CFF",
+          "backgroundColorDark": "#120F0CFF"
+        }
+      },
+      "game": {
+        "entry": "game.html",
+        "styles": {
+          "height": "tall",
+          "backgroundColor": "#120F0CFF",
+          "backgroundColorDark": "#120F0CFF"
+        }
+      }
+    }
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Create a new Wander post",
+        "description": "Post today's maze to the subreddit",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/post-create"
+      }
+    ]
+  },
+  "triggers": {
+    "onAppInstall": "/internal/triggers/on-app-install"
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build"
+  },
+  "marketingAssets": {
+    "icon": "assets/icon.png"
+  }
+}
