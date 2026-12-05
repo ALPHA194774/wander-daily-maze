@@ -4,6 +4,9 @@
 
 ![Wander splash](docs/screenshots/splash.png)
 
+- **Live demo post:** https://www.reddit.com/r/WanderDaily/comments/1ydt7v6/wander_a_new_maze_every_day/
+- **App listing:** https://developers.reddit.com/apps/wander-daily-maze
+
 ## How to play
 
 1. Open the daily post. The inline card shows today's maze number, a small preview, and how many players have already solved it.

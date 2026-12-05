@@ -1,7 +1,9 @@
 # Devpost submission — Wander
 
-Everything below is ready to paste into the Devpost form. Replace `{subreddit}`,
-`{app-url}`, `{repo-url}`, `{video-url}` with the real links on submit.
+Everything below is ready to paste into the Devpost form.
+App listing: https://developers.reddit.com/apps/wander-daily-maze
+Demo post: https://www.reddit.com/r/WanderDaily/comments/1ydt7v6/wander_a_new_maze_every_day/
+Still to fill in: `{repo-url}`, `{video-url}`.
 
 ## Project name
 
@@ -100,14 +102,21 @@ that means something.
 
 ## Try it
 
-- App listing: {app-url}
-- Demo post: {demo-post-url}
-- Test subreddit: r/{subreddit}
+- App listing: https://developers.reddit.com/apps/wander-daily-maze
+- Demo post: https://www.reddit.com/r/WanderDaily/comments/1ydt7v6/wander_a_new_maze_every_day/
+- Test subreddit: r/WanderDaily
 - Public repo: {repo-url}
 
 How to test in 30 seconds: open the demo post, tap **Play today's maze**, use the
 arrow keys or swipe to collect the three ✦ lanterns, then reach the ◈ gate. The
 win screen shows your steps, par, stars and streak.
+
+## Demo video (≤ 60 seconds)
+
+The video is optional but it is the only way judges see the post inside Reddit.
+Record it on your own machine while logged in (the live post is already up):
+OBS Studio, SimpleScreenRecorder, or your phone's screen recorder pointed at
+reddit.com/r/WanderDaily. Follow the script below; 45-60 s is plenty.
 
 ## Demo video script (≤ 60 seconds)
 
