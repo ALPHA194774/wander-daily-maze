@@ -5,6 +5,9 @@ Project page: https://devpost.com/software/wander-az4b53
 
 The copy below is what was entered, kept for edits before the deadline.
 
+Feedback Awards opt-in ticked, and the Developer Feedback Survey submitted
+(forms.gle/dW45UgK6SctevE756) — the opt-in is void without the survey.
+
 Verified 2026-12-06: the demo post loads and the card renders for a logged-out
 visitor on a phone (mobile data). Reddit's bot gate only triggers for headless
 browsers from datacenter IPs, not for real devices.
