@@ -4,6 +4,10 @@ Submitted to Reddit's Game of the Day Hackathon on 2026-12-06 (status: SUBMITTED
 Project page: https://devpost.com/software/wander-az4b53
 
 The copy below is what was entered, kept for edits before the deadline.
+
+Verified 2026-12-06: the demo post loads and the card renders for a logged-out
+visitor on a phone (mobile data). Reddit's bot gate only triggers for headless
+browsers from datacenter IPs, not for real devices.
 App listing: https://developers.reddit.com/apps/wander-daily-maze
 Demo post: https://www.reddit.com/r/WanderMaze/comments/1ye9wxh/wander_a_new_maze_every_day/
 Public repo: https://github.com/ALPHA194774/wander-daily-maze
