@@ -113,15 +113,22 @@ win screen shows your steps, par, stars and streak.
 
 ## Demo video (≤ 60 seconds)
 
-A ready-made 23-second demo is already cut: **`docs/wander-demo.mp4`** (1080x1920,
-H.264, title card - splash - full 78-step solve - win screen - end card). Upload
-that to YouTube as unlisted and paste the link, or record a live-Reddit version
-and I will cut it the same way.
+Two finished cuts are in `docs/`, both 25 s, H.264, 30 fps, silent:
 
-The video is optional but it is the only way judges see the post inside Reddit.
-Record it on your own machine while logged in (the live post is already up):
-OBS Studio, SimpleScreenRecorder, or your phone's screen recorder pointed at
-reddit.com/r/WanderDaily. Follow the script below; 45-60 s is plenty.
+- **`docs/wander-demo-16x9.mp4`** (1920x1080) — use this on Devpost/YouTube.
+  Brand copy on the left, the game on the right: title card, post card, full
+  78-step perfect solve, solved screen, end card.
+- **`docs/wander-demo.mp4`** (1080x1920) — the same cut, vertical, for phone,
+  Shorts or a Reddit post.
+
+Upload the 16:9 file to YouTube as unlisted and paste the link. The footage is a
+frame-accurate 2x capture of the exact build that runs inside Reddit: the post,
+the expanded board and the win screen, with real key presses driving the solve.
+
+The video is optional but it is the only way judges see the game without clicking
+through. If you prefer the Reddit chrome on screen, record the live post yourself
+(OBS, SimpleScreenRecorder or a phone) following the script below; it can be cut
+the same way.
 
 ## Demo video script (≤ 60 seconds)
 
@@ -130,7 +137,7 @@ reddit.com/r/WanderDaily. Follow the script below; 45-60 s is plenty.
 | 0:00–0:08 | Reddit feed, scroll to the Wander post. "A new maze every day, right in the feed." |
 | 0:08–0:15 | Tap Play, expanded board appears. "One shared puzzle. Three lanterns, one gate." |
 | 0:15–0:35 | Play with arrow keys, collect lanterns, gate lights up, reach it. "Par is the shortest possible route — can you match it?" |
-| 0:35–0:45 | Win screen: 100/par 100, ★★★, streak. "Streaks, stars, and a spoiler-free result to share." |
+| 0:35–0:45 | Win screen: your steps / par, ★★★, streak. "Streaks, stars, and a spoiler-free result to share." |
 | 0:45–0:55 | Back to feed card with "N players solved today · best X steps". "Everyone plays the same maze, every day." |
 | 0:55–1:00 | Logo + "Wander — a new maze every day." |
 
