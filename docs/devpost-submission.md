@@ -3,7 +3,7 @@
 Everything below is ready to paste into the Devpost form.
 App listing: https://developers.reddit.com/apps/wander-daily-maze
 Demo post: https://www.reddit.com/r/WanderMaze/comments/1ye9wxh/wander_a_new_maze_every_day/
-Still to fill in: `{repo-url}`.
+Still to fill in: `https://github.com/ALPHA194774/wander-daily-maze`.
 Demo video: https://youtu.be/xNonMsVWfjo (unlisted, 25 s).
 
 ## Project name
@@ -106,7 +106,7 @@ that means something.
 - App listing: https://developers.reddit.com/apps/wander-daily-maze
 - Demo post: https://www.reddit.com/r/WanderMaze/comments/1ye9wxh/wander_a_new_maze_every_day/
 - Test subreddit: r/WanderMaze (https://www.reddit.com/r/WanderMaze/)
-- Public repo: {repo-url}
+- Public repo: https://github.com/ALPHA194774/wander-daily-maze
 
 How to test in 30 seconds: open the demo post, tap **Play today's maze**, use the
 arrow keys or swipe to collect the three ✦ lanterns, then reach the ◈ gate. The
