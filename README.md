@@ -4,7 +4,7 @@
 
 ![Wander splash](docs/screenshots/splash.png)
 
-- **Live demo post:** https://www.reddit.com/r/WanderDaily/comments/1ydt7v6/wander_a_new_maze_every_day/
+- **Live demo post:** https://www.reddit.com/r/WanderMaze/comments/1ye9wxh/wander_a_new_maze_every_day/
 - **App listing:** https://developers.reddit.com/apps/wander-daily-maze
 
 ## How to play

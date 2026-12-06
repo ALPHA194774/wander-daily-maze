@@ -101,7 +101,7 @@ def end_card(width, height):
         ("every day at midnight UTC", font(REG, int(40 * s)), AMBER, int(12 * s)),
         ("same puzzle for everyone", font(REG, int(30 * s)), MUTED, int(50 * s)),
         ("par is the exact shortest route", font(REG, int(30 * s)), MUTED, int(10 * s)),
-        ("reddit.com/r/WanderDaily", font(BOLD, int(32 * s)), AMBER, int(46 * s)),
+        ("reddit.com/r/WanderMaze", font(BOLD, int(32 * s)), AMBER, int(46 * s)),
         ("Game of the Day · Devvit Web", font(REG, int(24 * s)), DIM, int(40 * s)),
     ]
     block(img, items, cy_bias=0.0)
@@ -188,7 +188,7 @@ def panel(stage):
         y += 52
 
     f_foot = font(REG, 22)
-    d.text((x, 900), "reddit.com/r/WanderDaily", font=f_foot, fill=DIM)
+    d.text((x, 900), "reddit.com/r/WanderMaze", font=f_foot, fill=DIM)
     return img
 
 
