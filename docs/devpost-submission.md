@@ -3,7 +3,8 @@
 Everything below is ready to paste into the Devpost form.
 App listing: https://developers.reddit.com/apps/wander-daily-maze
 Demo post: https://www.reddit.com/r/WanderDaily/comments/1ydt7v6/wander_a_new_maze_every_day/
-Still to fill in: `{repo-url}`, `{video-url}`.
+Still to fill in: `{repo-url}`.
+Demo video: https://youtu.be/Fl-ftft-sec (unlisted, 25 s).
 
 ## Project name
 
@@ -113,7 +114,8 @@ win screen shows your steps, par, stars and streak.
 
 ## Demo video (≤ 60 seconds)
 
-Two finished cuts are in `docs/`, both 25 s, H.264, 30 fps, silent:
+Two finished cuts are in `docs/`, both 25 s, H.264, 30 fps, silent. The 16:9 cut is
+already uploaded as unlisted: **https://youtu.be/Fl-ftft-sec**
 
 - **`docs/wander-demo-16x9.mp4`** (1920x1080) — use this on Devpost/YouTube.
   Brand copy on the left, the game on the right: title card, post card, full
