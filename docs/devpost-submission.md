@@ -123,9 +123,9 @@ already uploaded as unlisted: **https://youtu.be/xNonMsVWfjo**
 - **`docs/wander-demo.mp4`** (1080x1920) — the same cut, vertical, for phone,
   Shorts or a Reddit post.
 
-Upload the 16:9 file to YouTube as unlisted and paste the link. The footage is a
-frame-accurate 2x capture of the exact build that runs inside Reddit: the post,
-the expanded board and the win screen, with real key presses driving the solve.
+The YouTube upload is the 16:9 file, unlisted. The footage is a frame-accurate 2x
+capture of the exact build that runs inside Reddit: the post, the expanded board
+and the win screen, with real key presses driving the solve.
 
 The video is optional but it is the only way judges see the game without clicking
 through. If you prefer the Reddit chrome on screen, record the live post yourself
