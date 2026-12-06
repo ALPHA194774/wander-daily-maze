@@ -1,6 +1,9 @@
 # Devpost submission — Wander
 
-Everything below is ready to paste into the Devpost form.
+Submitted to Reddit's Game of the Day Hackathon on 2026-12-06 (status: SUBMITTED).
+Project page: https://devpost.com/software/wander-az4b53
+
+The copy below is what was entered, kept for edits before the deadline.
 App listing: https://developers.reddit.com/apps/wander-daily-maze
 Demo post: https://www.reddit.com/r/WanderMaze/comments/1ye9wxh/wander_a_new_maze_every_day/
 Public repo: https://github.com/ALPHA194774/wander-daily-maze
