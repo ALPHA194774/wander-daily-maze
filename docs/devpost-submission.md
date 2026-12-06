@@ -113,6 +113,11 @@ win screen shows your steps, par, stars and streak.
 
 ## Demo video (≤ 60 seconds)
 
+A ready-made 23-second demo is already cut: **`docs/wander-demo.mp4`** (1080x1920,
+H.264, title card - splash - full 78-step solve - win screen - end card). Upload
+that to YouTube as unlisted and paste the link, or record a live-Reddit version
+and I will cut it the same way.
+
 The video is optional but it is the only way judges see the post inside Reddit.
 Record it on your own machine while logged in (the live post is already up):
 OBS Studio, SimpleScreenRecorder, or your phone's screen recorder pointed at
